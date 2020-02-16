@@ -1,1 +1,1 @@
-Welcome to the w wiki!
+欢迎来到本站的维基页。
